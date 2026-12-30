@@ -12,3 +12,10 @@ o.cursorlineopt ='both' -- to enable cursorline!
 -- (Optional) If you want to enable mouse support to copy text on select
 o.mouse = "a"
 
+-- Keep heavy horizontal dividers connected to light vertical dividers.
+vim.opt.fillchars:append {
+  horiz = "━",
+  horizup = "┷",
+  horizdown = "┯",
+  verthoriz = "┿",
+}

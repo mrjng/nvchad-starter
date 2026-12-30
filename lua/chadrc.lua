@@ -20,6 +20,15 @@ M.base46 = {
     -- Make the comment italic
     Comment = { italic = true , fg = "#8b9bb4"},
 	  ["@comment"] = { italic = true, fg = "#8b9bb4"},
+
+    -- Make window split dividers clearly visible (high-contrast white)
+    WinSeparator = { fg = "#ffffff", bg = "NONE" },
+    StatusLine = { bg = "#2e3c64" },
+  },
+
+  -- Base46 does not define the inactive statusline group.
+  hl_add = {
+    StatusLineNC = { bg = "#1f2335" },
   },
 }
 
