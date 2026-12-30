@@ -61,3 +61,18 @@ vim.lsp.enable("clangd")
 for _, server in ipairs(servers) do
   vim.lsp.enable(server)
 end
+
+vim.lsp.config("ruff", { on_attach = on_attach })
+vim.lsp.enable("ruff")
+
+vim.lsp.config("slang_server", {
+  cmd = { "slang-server" },
+  filetypes = { "systemverilog", "verilog" },
+  root_markers = { ".slang", ".git" },
+  capabilities = capabilities,
+  on_attach = function(client, bufnr)
+    on_attach(client, bufnr)
+    vim.lsp.codelens.enable(true, { bufnr = bufnr, client_id = client.id })
+  end,
+})
+vim.lsp.enable("slang_server")
