@@ -7,6 +7,11 @@ local map = vim.keymap.set
 map("n", ";", ":", { desc = "CMD enter command mode" })
 map("i", "jk", "<ESC>")
 
+-- Navigation keys without Ctrl, which terminal multiplexers often capture
+map("n", "gb", "<C-t>", { desc = "Go back from definition" })
+map("n", "gl", "<C-o>", { desc = "Go to last location" })
+map("n", "gL", "<C-i>", { desc = "Go to next location" })
+
 -- map({ "n", "i", "v" }, "<C-s>", "<cmd> w <cr>")
 
 -- Nvim DAP
