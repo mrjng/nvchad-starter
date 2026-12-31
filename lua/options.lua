@@ -12,6 +12,9 @@ o.cursorlineopt ='both' -- to enable cursorline!
 -- (Optional) If you want to enable mouse support to copy text on select
 o.mouse = "a"
 
+-- Run .nvim.lua of the current directory after asking to trust it
+o.exrc = true
+
 -- Keep heavy horizontal dividers connected to light vertical dividers.
 vim.opt.fillchars:append {
   horiz = "━",
